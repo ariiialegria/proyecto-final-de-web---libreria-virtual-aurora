@@ -1,0 +1,102 @@
+/* Banner principal */
+.banner {
+  height: 85vh;
+  overflow: hidden;
+  position: relative;
+}
+
+.banner img {
+  object-fit: cover;
+  height: 100%;
+  width: 100%;
+  filter: brightness(60%); /* oscurece para resaltar texto */
+  transition: filter 0.5s ease;
+}
+
+.banner img:hover {
+  filter: brightness(70%);
+}
+
+.banner-text {
+  max-width: 90%;
+}
+
+.banner h1 {
+  font-size: 4rem;
+  font-family: "Playfair Display", serif;
+  letter-spacing: 2px;
+  text-shadow: 3px 3px 10px rgba(0, 0, 0, 0.6);
+}
+
+.banner p {
+  font-family: "Poppins", sans-serif;
+  text-shadow: 1px 1px 8px rgba(0, 0, 0, 0.5);
+}
+
+/* Sección Nosotros */
+.nosotros-section {
+  background-color:  #f6d28b;;
+  border-radius: 20px;
+  padding: 3rem 2rem;
+}
+
+.titulo-aurora {
+  font-family: "Playfair Display", serif;
+  color: #7a4a3b;
+  font-size: 2rem;
+  margin-bottom: 1rem;
+}
+
+.texto-aurora {
+  font-family: "Poppins", sans-serif;
+  color: #3a2e2e;
+  line-height: 1.7;
+  margin-bottom: 1rem;
+}
+
+/* Botón Aurora */
+.btn-aurora {
+  background-color: #7a4a3b;
+  color: #fff;
+  border-radius: 25px;
+  padding: 8px 22px;
+  transition: all 0.3s ease;
+}
+
+.btn-aurora:hover {
+  background-color: #b37b5d;
+  transform: scale(1.05);
+}
+
+/* Imagen Aurora */
+.img-aurora {
+  max-width: 90%;
+  border-radius: 15px;
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.1);
+  transition: transform 0.4s ease;
+}
+
+.img-aurora:hover {
+  transform: scale(1.03);
+}
+
+/* Responsivo */
+@media (max-width: 768px) {
+  .banner {
+    height: 60vh;
+  }
+
+  .banner h1 {
+    font-size: 2.5rem;
+  }
+
+  .nosotros-section {
+    text-align: center;
+    padding: 2rem 1rem;
+  }
+
+  .img-aurora {
+    max-width: 100%;
+    margin-top: 1.5rem;
+  }
+}

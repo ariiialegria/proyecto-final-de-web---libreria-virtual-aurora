@@ -1,0 +1,21 @@
+<div class="container">
+    <h1>Nuevo Producto</h1>
+    <!-- insertamos directivas formGroup en etiqueta form para crear y vincular un formulario reactivo -->
+    <form [formGroup]="nuevoProducto" (ngSubmit)="crearProducto()">
+        <div class="mb-3">
+            <label for="titulo">titulo</label>
+            <!-- formcontrolname -> obtiene el valor individual de cada dato ingresado  -->
+            <input id="titulo" type="text"  class="form-control" formControlName="titulo">
+        </div>
+        <div class="mb-3">
+            <label for="descripcion">descripcion</label>
+            <input id="descripcion" type="text" class="form-control" formControlName="descripcion">
+        </div>
+        <div class="mb-3">
+            <label for="precio">precio</label>
+            <input id="precio" type="number" class="form-control" formControlName="precio">
+        </div>
+        <!-- el boton se va a deshabilitar cuando el formulario "nuevoproducto" no sea valido ("!") ej: faltan rellenar campos -->
+        <button type="submit" class="btn btn-primary w-100" [disabled]="!nuevoProducto.valid">agregar </button>
+    </form>
+</div>

@@ -1,0 +1,108 @@
+/* 🌅 Banner */
+.banner {
+    height: 75vh;
+    overflow: hidden;
+    position: relative;
+}
+
+.banner img {
+    object-fit: cover;
+    height: 100%;
+    filter: brightness(60%);
+    transition: all 0.5s ease;
+}
+
+.banner img:hover {
+    filter: brightness(75%);
+}
+
+.banner h1 {
+    font-family: "Playfair Display", serif;
+    font-size: 4rem;
+    color: #f6d28b;
+    text-shadow: 2px 2px 12px rgba(0, 0, 0, 0.6);
+}
+
+/* ✨ Sección general */
+.novedades-section {
+    background-color: #fffaf6;
+    border-radius: 20px;
+    padding: 3rem 2rem;
+}
+
+/* 🛍️ Título */
+.titulo-aurora {
+    font-family: "Playfair Display", serif;
+    color: #7a4a3b;
+    font-size: 2rem;
+}
+
+/* 💫 Card */
+.card {
+    border: none;
+    background-color: #fdf8f4;
+    box-shadow: 0 5px 14px rgba(0, 0, 0, 0.1);
+    transition: all 0.3s ease;
+    border-radius: 10px;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 22px rgba(0, 0, 0, 0.15);
+}
+
+.card-img-top {
+    object-fit: contain;
+    height: 280px;
+    background-color: #fff;
+    border-radius: 10px 10px 0 0;
+    padding: 10px;
+}
+
+/* 📝 Texto */
+.card-title {
+    font-family: "Playfair Display", serif;
+    color: #7a4a3b;
+    text-align: center;
+    font-size: 1.1rem;
+}
+
+.card-text {
+    font-family: "Poppins", sans-serif;
+    color: #3a2e2e;
+    text-align: center;
+}
+
+.precio {
+    color: #9c7b6a;
+    font-weight: 600;
+    margin-bottom: 0.5rem;
+}
+
+/* 🌸 Botones */
+.btn-aurora {
+    background-color: #7a4a3b;
+    color: #fff;
+    border-radius: 25px;
+    padding: 6px 16px;
+    transition: all 0.3s ease;
+    font-size: 0.9rem;
+}
+
+.btn-aurora:hover {
+    background-color: #b37b5d;
+    transform: scale(1.05);
+}
+
+/* 🎠 Carrusel */
+.carousel-control-prev-icon,
+.carousel-control-next-icon {
+    filter: invert(70%) sepia(20%) saturate(200%) hue-rotate(320deg);
+}
+
+/* Responsivo */
+@media (max-width: 768px) {
+    .card-img-top {
+        height: 220px;
+    }
+}

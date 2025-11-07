@@ -1,1 +1,150 @@
 /* You can add global styles to this file, and also import other style files */
+/* body */
+body {
+  background-color: #fdf8f4; /* crema suave, casi blanco */
+  color: #3a2e2e; /* marrón oscuro para texto */
+  font-family: "Poppins", sans-serif;
+}
+
+
+/*  NAVBAR AURORA */
+.navbar {
+  background-color: #fdf8f4 !important; /* fondo crema suave */
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+  font-family: "Poppins", sans-serif;
+  padding: 0.8rem 2rem;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.navbar-brand {
+  font-family: "Playfair Display", serif;
+  font-size: 1.8rem;
+  font-weight: 700;
+  color: #7a4a3b;
+  letter-spacing: 1px;
+}
+
+.navbar-brand:hover {
+  color: #b37b5d;
+}
+
+.navbar-nav .nav-link {
+  color: #3a2e2e;
+  font-weight: 500;
+  margin-right: 15px;
+  transition: color 0.3s ease, transform 0.3s ease;
+}
+
+.navbar-nav .nav-link:hover,
+.navbar-nav .nav-link.active {
+  color: #b37b5d;
+  transform: scale(1.05);
+}
+
+.navbar-toggler {
+  border: none;
+  background: none;
+}
+
+.navbar-toggler-icon {
+  background-image: url("data:image/svg+xml;charset=utf8,%3Csvg viewBox='0 0 30 30' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath stroke='rgba%28122,74,59, 0.8%29' stroke-width='2' stroke-linecap='round' stroke-miterlimit='10' d='M4 7h22M4 15h22M4 23h22'/%3E%3C/svg%3E");
+}
+
+/*  FOOTER AURORA */
+#footer {
+  background-color: #3a2e2e;
+  color: #fdf8f4;
+  padding: 4rem 2rem;
+  font-family: "Poppins", sans-serif;
+}
+
+#footer h5 {
+  color: #f6d28b;
+  font-family: "Playfair Display", serif;
+  font-size: 1.2rem;
+  margin-bottom: 1rem;
+}
+
+#footer ul li a {
+  color: #fdf8f4;
+  text-decoration: none;
+  transition: color 0.3s ease;
+  font-size: 0.95rem;
+}
+
+#footer ul li a:hover {
+  color: #f6d28b;
+}
+
+#footer form h5 {
+  color: #f6d28b;
+}
+
+#footer form p {
+  color: #fdf8f4;
+}
+
+#footer input.form-control {
+  border-radius: 25px;
+  border: none;
+  padding: 0.6rem 1rem;
+  font-size: 0.9rem;
+}
+
+#footer button.btn-primary {
+  background-color: #7a4a3b;
+  border: none;
+  border-radius: 25px;
+  padding: 0.6rem 1.2rem;
+  transition: background-color 0.3s ease;
+}
+
+#footer button.btn-primary:hover {
+  background-color: #b37b5d;
+}
+
+/* 🔸 Línea inferior */
+#footer .border-top {
+  border-top: 1px solid rgba(255, 255, 255, 0.3) !important;
+}
+
+/* 🔸 Derechos reservados */
+#footer p {
+  margin-bottom: 0;
+  font-size: 0.9rem;
+}
+
+/* 🔸 Íconos de redes */
+#footer .list-unstyled a {
+  color: #fdf8f4;
+  transition: color 0.3s ease;
+}
+
+#footer .list-unstyled a:hover {
+  color: #f6d28b;
+}
+
+/* 🪶 RESPONSIVE */
+@media (max-width: 768px) {
+  .navbar-brand {
+    font-size: 1.5rem;
+  }
+
+  #footer {
+    text-align: center;
+  }
+
+  #footer .row {
+    flex-direction: column;
+  }
+
+  #footer ul {
+    padding-left: 0;
+  }
+
+  #footer form {
+    margin-top: 2rem;
+  }
+}

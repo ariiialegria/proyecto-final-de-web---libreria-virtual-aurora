@@ -1,0 +1,229 @@
+/*  Banner principal */
+.banner {
+  height: 85vh;
+  overflow: hidden;
+  position: relative;
+}
+
+.banner img {
+  object-fit: cover;
+  height: 100%;
+  filter: brightness(60%); /* oscurece la imagen para resaltar el texto */
+  transition: all 0.5s ease;
+}
+
+.banner img:hover {
+  filter: brightness(70%);
+}
+
+.banner h1 {
+  font-size: 5rem;
+  font-family: "Playfair Display", serif;
+  letter-spacing: 2px;
+  text-shadow: 3px 3px 10px rgba(0, 0, 0, 0.6);
+}
+
+.textAurora {
+  color: #f6d28b; /* tono dorado suave */
+}
+
+.banner p {
+  font-size: 1.4rem;
+  font-family: "Poppins", sans-serif;
+  text-shadow: 1px 1px 8px rgba(0, 0, 0, 0.6);
+}
+
+/* 📚 Contenedor general de libros */
+.container-libros {
+  justify-content: center;
+  background-color: #fffaf6;
+  padding: 2rem 1rem;
+}
+
+/* 📖 Imagen del libro */
+.card-img-top {
+  width: 100%;
+  height: 240px; /* altura fija más pequeña */
+  object-fit: contain; /* 🔥 muestra la imagen entera sin recortarla */
+  border-top-left-radius: 10px;
+  border-top-right-radius: 10px;
+  background-color: #fdf8f4; /* fondo suave para cuando la imagen no llena el alto */
+  padding: 6px; /* padding reducido proporcionalmente */
+  transition: all 0.4s ease;
+}
+
+.card:hover .card-img-top {
+  transform: scale(1.02);
+  filter: brightness(95%);
+}
+/* mismo alto */
+.card {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.card-body {
+  flex-grow: 1;
+}
+
+
+/* 📝 Título, autor y precio */
+.card-title {
+  font-family: "Playfair Display", serif;
+  font-size: 1.1rem; /* reducido de 1.2rem */
+  color: #7a4a3b;
+  text-align: center;
+  margin-bottom: 0.3rem; /* reducido de 0.4rem */
+}
+
+.card-body h6 {
+  font-family: "Poppins", sans-serif;
+  color: #9c7b6a;
+  font-weight: 500;
+  font-size: 0.85rem; /* reducido de 0.9rem */
+  text-align: center;
+}
+
+.card-text {
+  font-family: "Poppins", sans-serif;
+  color: #3a2e2e;
+  font-size: 0.9rem; /* reducido de 0.95rem */
+  text-align: center;
+  margin-bottom: 0.25rem; /* reducido de 0.3rem */
+}
+
+.card-text.precio {
+  font-weight: 600;
+  color: #7a4a3b;
+}
+
+/* 💛 Botones */
+.card .btn {
+  display: block;
+  margin: 0.4rem auto;
+  border-radius: 25px;
+  font-size: 0.9rem;
+  padding: 8px 20px;
+  transition: all 0.3s ease;
+}
+
+/* Botón principal: Comprar */
+.card .btn-primary {
+  background-color: #7a4a3b;
+  border: none;
+  color: #fff;
+}
+
+.card .btn-primary:hover {
+  background-color: #b37b5d;
+  transform: scale(1.05);
+}
+
+/* 🌸 Modal Aurora */
+.modal-content {
+  border-radius: 15px;
+  overflow: hidden;
+  background-color: #fffaf6;
+  font-family: "Poppins", sans-serif;
+  color: #3a2e2e;
+}
+
+.modal-header {
+  background-color: #fdf8f4;
+  border-bottom: 2px solid #f3e6dd;
+}
+
+.modal-title {
+  font-family: "Playfair Display", serif;
+  color: #7a4a3b;
+  font-size: 1.3rem;
+}
+
+.modal-body {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.modal-body img {
+  width: 220px;
+  height: auto;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  margin-bottom: 1rem;
+}
+
+.modal-info p {
+  font-family: "Poppins", sans-serif;
+  font-size: 0.95rem;
+  color: #3a2e2e;
+  line-height: 1.6;
+}
+
+.modal-info p:first-child {
+  font-weight: 600;
+  color: #9c7b6a;
+}
+
+/* Botones del modal */
+.modal-footer .btn {
+  border-radius: 25px;
+  padding: 8px 20px;
+  font-size: 0.9rem;
+  transition: all 0.3s ease;
+}
+
+.modal-footer .btn-secondary {
+  background-color: #ddd;
+  border: none;
+  color: #3a2e2e;
+}
+
+.modal-footer .btn-secondary:hover {
+  background-color: #b37b5d;
+  color: #fff;
+}
+
+.modal-footer .btn-primary {
+  background-color: #7a4a3b;
+  border: none;
+  color: #fff;
+}
+
+.modal-footer .btn-primary:hover {
+  background-color: #b37b5d;
+  transform: scale(1.05);
+}
+
+/* 📱 Responsivo */
+@media (max-width: 992px) {
+  .card {
+    width: 14rem; /* reducido de 16rem */
+  }
+
+  .card-img-top {
+    height: 200px; /* reducido proporcionalmente */
+  }
+}
+
+@media (max-width: 576px) {
+  .card {
+    width: 100%;
+  }
+
+  .card-img-top {
+    height: 180px; /* reducido proporcionalmente */
+  }
+
+  .modal-body {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .modal-body img {
+    width: 160px;
+  }
+}
+
