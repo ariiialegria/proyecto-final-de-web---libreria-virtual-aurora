@@ -1,0 +1,48 @@
+<div class="container-libros row">
+  <div class="col-lg-3 col-md-6 col-sm-12 mb-4" *ngFor="let i of infoRemeras">
+    <div class="card h-100">
+      <img src="{{i.img}}" class="card-img-top" alt="...">
+      <div class="card-body">
+        <h5 class="card-title">{{ i.titulo }}</h5>
+        <p class="card-text">{{ i.precio }}</p>
+        <!--         <a href="#" class="btn btn-action">ver más</a>-->
+        <!-- enviamos por parametro del evento click a un elemento seleccionado de la coleccion -->
+        <button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#verMas"
+          (click)="verMas(i)">
+          Ver Más
+        </button>
+        <!-- función para deshabilitar el botón compra -->
+        <a (click)="mensajeError()">Comprar</a>
+       <!--  <a href="#" class="btn btn-primary">Comprar</a> -->
+
+
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Button trigger modal -->
+
+
+<!-- Modal BIDIRECCIONAL -->
+<div class="modal fade" id="verMas" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <div class="modal-header">
+        <!-- admite propiedades de la variable -->
+        <h1 class="modal-title fs-5" id="exampleModalLabel">{{ProductosSeleccionado?.titulo}}</h1>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body">
+        <!-- descripcion -->
+        <div class="modal-info">
+          <p>{{ProductosSeleccionado?.descripcion}}</p>
+        </div>
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cerrar</button>
+        <button type="button" class="btn btn-primary">Comprar</button>
+      </div>
+    </div>
+  </div>
+</div>

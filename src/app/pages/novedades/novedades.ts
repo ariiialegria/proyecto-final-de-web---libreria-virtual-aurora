@@ -13,93 +13,56 @@ export class Novedades {
 
   constructor() {
     this.infoNovedades = [
-      /* tote bags */
-      {
+     {
         id: "1",
-        titulo: "Tote Bag Lectora",
-        precio: "$15.000",
-        img: "https://i.etsystatic.com/5578585/r/il/20e799/2881327168/il_794xN.2881327168_kbkw.jpg",
-        descripcion: " Bolso literario de material resistente para llevar libros.\nRegalo ideal para amantes de los libros"
+        titulo: "QUE QUEDARA DE NOSOTROS",
+        autor: "Eduardo Sacheri",
+        precio: "$40.000",
+        img: "https://acdn-us.mitiendanube.com/stores/004/088/117/products/736882-e0857f80b2c2780da517607967364059-640-0.webp",
+        descripcion: "Guerra de Malvinas de 1982, profundizando en el día a día de los soldados en el campo de batalla. Los personajes, algunos ya presentados en Demasiado lejos, enfrentan las adversidades del conflicto como el frío, el miedo y las privaciones, y exploran la complejidad de los sentimientos humanos en una situación límite, como la valentía, la solidaridad, la nobleza y el egoísmo. "
       },
       {
         id: "2",
-        titulo: "Tote Bag Romantica",
-        precio: "$15.000",
-        img: "https://i.etsystatic.com/19141667/r/il/acc897/7069726550/il_794xN.7069726550_pcyz.jpg",
-        descripcion: "Bolso literario de material resistente para llevar libros.\nRegalo ideal para amantes de los libros"
+        titulo: "LAS INDIGNAS",
+        autor: "Agustina Bazterrica",
+        precio: "$30.000",
+        img: "https://acdn-us.mitiendanube.com/stores/004/088/117/products/709161-513de15b0ba0349b6717402019388148-1024-1024.webp",
+        descripcion: "Una distopía sobre el fanatismo y el control religioso, ambientada en una sociedad que sacrifica mujeres en nombre de la fe."
       },
       {
         id: "3",
-        titulo: "Tote Bag Club de Libros",
-        precio: "$15.000",
-        img: "https://i.etsystatic.com/60849048/r/il/ad0c02/7173828619/il_794xN.7173828619_5p1k.jpg",
-        descripcion: "Bolso literario de material resistente para llevar libros.\nRegalo ideal para amantes de los libros"
+        titulo: "NACI PARA CORRER",
+        autor: "Franco Colapinto",
+        precio: "$20.000",
+        img: "https://acdn-us.mitiendanube.com/stores/004/088/117/products/736853-1245cde4bacf2155e417607966894621-640-0.webp",
+        descripcion: "Franco Colapinto, el primer piloto argentino que llega a la Fórmula 1 en más de veinte años, cuenta su historia en primera persona"
       },
       {
         id: "4",
-        titulo: "Tote Bag Charlie",
-        precio: "$15.000",
-        img: "https://i.etsystatic.com/19141667/r/il/676b2b/7140335219/il_794xN.7140335219_62f0.jpg",
-        descripcion: " Bolso literario de material resistente para llevar libros.\nRegalo ideal para amantes de los libros"
+        titulo: "LA MUERTE AJENA",
+        autor: "Claudia Piñeiro",
+        precio: "$30.000",
+        img: "https://acdn-us.mitiendanube.com/stores/004/088/117/products/729474-0bc546e1d9b457307417455269481654-1024-1024.webp",
+        descripcion: "La muerte ajena de Claudia Piñeiro es un thriller que narra la historia de Verónica Balda, una periodista que, al enterarse de la caída de una joven desde un edificio de lujo, descubre que la víctima es su hermana desconocida"
       },
       {
         id: "5",
-        titulo: "Tote Bag Es un Buen Dia Para Leer",
-        precio: "$15.000",
-        img: "https://i.etsystatic.com/19141667/r/il/3d3b8d/7117617043/il_794xN.7117617043_ars3.jpg",
-        descripcion: "Bolso literario de material resistente para llevar libros.\nRegalo ideal para amantes de los libros"
+        titulo: "TAYLOR SWIFT. UN DIARIO SWIFTIE",
+        autor: "Laia Lopez / Marcos Bueno",
+        precio: "$28.000",
+        img: "https://acdn-us.mitiendanube.com/stores/004/088/117/products/718227-671cbd04697e9cc1ae17275686820109-1024-1024.webp",
+        descripcion: "Un recorrido ilustrado por la carrera de Taylor Swift, con espacios para escribir, reflexionar y conectar con su música."
       },
       {
         id: "6",
-        titulo: "Tote Bag Minimalista",
-        precio: "$15.000",
-        img: "https://i.etsystatic.com/19141667/r/il/124b53/7117864789/il_794xN.7117864789_47do.jpg",
-        descripcion: "Bolso literario de material resistente para llevar libros.\nRegalo ideal para amantes de los libros"
+        titulo: "CADÁVER EXQUISITO",
+        autor: "Agustina Bazterrica",
+        precio: "$38.000",
+        img: "https://acdn-us.mitiendanube.com/stores/004/088/117/products/686368-c92782456cc0eebf1a17277351557296-1024-1024.webp",
+        descripcion: "Una distopía cruda y poética donde la autora reflexiona sobre los límites de la humanidad, el consumo y la violencia sistemática."
+    
       },
-      /* marca paginas */
-      {
-        id: "7",
-        titulo: "Marca Páginas de Gatito",
-        precio: "$5.000",
-        img: "https://i.etsystatic.com/18414603/r/il/7bf958/6962615621/il_794xN.6962615621_la2y.jpg",
-        descripcion: "Marcapáginas de gato negro asomado, bonito regalo para amantes de los libros, accesorio de lectura para libros, diarios y cuadernos."
-      },
-       {
-        id: "8",
-        titulo: "Marca Página Patita",
-        precio: "$5.000",
-        img: "https://i.etsystatic.com/24347631/r/il/bb46a0/5696070193/il_794xN.5696070193_5xo8.jpg",
-        descripcion: "Marcador de recorte de pata de gato impreso en 3D"
-      },
-       {
-        id: "9",
-        titulo: "Anillo de Lectura",
-        precio: "$5.000",
-        img: "https://i.etsystatic.com/11729344/r/il/316ea7/3676857068/il_794xN.3676857068_dkxb.jpg",
-        descripcion: "Portapáginas de madera hecho a mano: anillo de lectura - Regalo para amantes de los libros"
-      },
-      /* remeras */
-      {
-        id: "10",
-        titulo: "Remera Star",
-        precio: "$25.000",
-        img: "https://i.etsystatic.com/32680154/r/il/ecaa7e/7289208539/il_794xN.7289208539_gfoe.jpg",
-        descripcion: "«Ratas al revés es estrella» - Camiseta unisex de ratas."
-      },
-       {
-        id: "11",
-        titulo: "Remera Paloma",
-        precio: "$25.000",
-        img: "https://i.etsystatic.com/32680154/r/il/a75a16/7241250200/il_794xN.7241250200_k525.jpg",
-        descripcion: "Si hago travesuras una vez, las haré todas - Camiseta unisex de paloma"
-      },
-       {
-        id: "12",
-        titulo: "Remera Paloma con Ansiedad",
-        precio: "$25.000",
-        img: "https://i.etsystatic.com/32192509/r/il/ad0e4d/6990035914/il_794xN.6990035914_815f.jpg",
-        descripcion: "No lucho contra la ansiedad, soy bueno en eso - camiseta unisex de paloma"
-      },
+      
 
 
     ]
@@ -116,5 +79,8 @@ export class Novedades {
    */
   verMas(producto: any) {
     this.ProductosSeleccionado = producto;
+  }
+   mensajeError() {
+    alert("falla al redireccionar");
   }
 }

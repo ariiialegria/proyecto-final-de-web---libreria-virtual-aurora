@@ -1,0 +1,58 @@
+/* 🌿 Estilo general del navbar */
+.navbar {
+  background-color: #fdf8f4 !important;
+  font-family: "Poppins", sans-serif;
+  padding: 1rem 2rem;
+}
+
+.navbar-brand img {
+  transition: transform 0.3s ease;
+}
+
+.navbar-brand img:hover {
+  transform: scale(1.05);
+}
+
+/* ✨ Links del menú */
+.nav-link {
+  color: #7a4a3b !important;
+  font-weight: 500;
+  margin-right: 1rem;
+  transition: color 0.3s ease;
+}
+
+.nav-link:hover,
+.nav-link.active {
+  color: #b37b5d !important;
+}
+
+/* 🔽 Dropdown */
+.dropdown-menu {
+  background-color: #fffaf6;
+  border: none;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.dropdown-item {
+  color: #7a4a3b;
+  font-family: "Poppins", sans-serif;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.dropdown-item:hover {
+  background-color: #f5e4d8;
+  color: #b37b5d;
+}
+
+/* 🧭 Toggler para vista móvil */
+.navbar-toggler {
+  border: none;
+}
+
+.navbar-toggler:focus {
+  box-shadow: none;
+}
+
+.navbar-toggler-icon {
+  filter: invert(40%);
+}

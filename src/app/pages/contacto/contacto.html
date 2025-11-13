@@ -1,1 +1,48 @@
-<p>contacto works!</p>
+<section class="contacto-section my-5">
+  <div class="container">
+    <h1 class="text-center mb-4">Contacto</h1>
+
+    <div class="row align-items-center">
+      <!-- 📨 FORMULARIO -->
+      <div class="col-md-6">
+        <form [formGroup]="formularioContacto" (ngSubmit)="enviarMensaje()">
+          <div class="mb-3">
+            <label for="nombre">Nombre</label>
+            <input id="nombre" type="text" class="form-control" formControlName="nombre">
+          </div>
+          <div class="mb-3">
+            <label for="email">Email</label>
+            <input id="email" type="email" class="form-control" formControlName="email">
+          </div>
+          <div class="mb-3">
+            <label for="asunto">Asunto</label>
+            <input id="asunto" type="text" class="form-control" formControlName="asunto">
+          </div>
+          <div class="mb-3">
+            <label for="mensaje">Mensaje</label>
+            <textarea id="mensaje" class="form-control" formControlName="mensaje" rows="4"></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary w-100" [disabled]="!formularioContacto.valid">Enviar</button>
+        </form>
+      </div>
+
+      <!-- 📍 DATOS DE CONTACTO -->
+      <div class="col-md-6 text-center">
+        <img src="../../../assets/pexels-abby-chung-371167-1106468.jpg"
+             alt="Aurora contacto"
+             class="img-fluid img-contacto mb-4">
+        <div class="info-contacto">
+          <p><strong>📍 Dirección:</strong> Roca e Italia - Cipolletti, Río Negro</p>
+          <p><strong>📞 Teléfono:</strong> +54 299 5043989</p>
+          <p><strong>✉️ Email:</strong> ayuda.auroracafe@gmail.com</p>
+          <p><strong>🕓 Horarios:</strong> Lunes a viernes de 9 a 18 hs</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+  
+
+

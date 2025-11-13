@@ -1,0 +1,144 @@
+/*  Estructura general */
+.comunidad-section {
+  background-color: #fdf8f4;
+  border-radius: 20px;
+  padding: 3rem 2rem;
+}
+
+
+
+/*  Responsivo */
+@media (max-width: 992px) {
+  .banner {
+    height: 60vh;
+  }
+
+  .banner-text h1 {
+    font-size: 2.8rem;
+  }
+
+  .banner-text p {
+    font-size: 1rem;
+  }
+}
+
+@media (max-width: 576px) {
+  .banner {
+    height: 55vh;
+  }
+
+  .banner-text h1 {
+    font-size: 2.2rem;
+  }
+
+  .banner-text p {
+    font-size: 0.95rem;
+    padding: 0.8rem 1rem;
+  }
+}
+
+
+/*  Título principal */
+.titulo-aurora {
+  font-family: "Playfair Display", serif;
+  color: #7a4a3b;
+  font-size: 2rem;
+  margin-bottom: 1rem;
+}
+
+/*  Subtítulo */
+.subtitulo-aurora {
+  font-family: "Playfair Display", serif;
+  color: #9c7b6a;
+  font-size: 1.5rem;
+}
+
+/* 📖 Texto descriptivo */
+.texto-aurora {
+  font-family: "Poppins", sans-serif;
+  color: #3a2e2e;
+  line-height: 1.7;
+  margin-bottom: 2rem;
+}
+
+/*  Formulario */
+.form-comunidad .form-label {
+  font-family: "Poppins", sans-serif;
+  color: #7a4a3b;
+  font-weight: 500;
+}
+
+.form-comunidad .form-control {
+  border-radius: 20px;
+  border: 1px solid #d8c3b0;
+  background-color: #fffaf6;
+  padding: 10px 15px;
+  color: #3a2e2e;
+  transition: all 0.3s ease;
+}
+
+.form-comunidad .form-control:focus {
+  border-color: #b37b5d;
+  box-shadow: 0 0 6px rgba(179, 123, 93, 0.4);
+  outline: none;
+}
+
+/*  Botón */
+.btn-aurora {
+  background-color: #7a4a3b;
+  color: #fff;
+  border-radius: 25px;
+  padding: 10px 22px;
+  border: none;
+  font-size: 0.95rem;
+  transition: all 0.3s ease;
+}
+
+.btn-aurora:hover {
+  background-color: #b37b5d;
+  transform: scale(1.05);
+}
+
+/*  Opiniones */
+.opinion-card {
+  border: none;
+  background-color: #fffaf6;
+  border-radius: 12px;
+  box-shadow: 0 5px 14px rgba(0, 0, 0, 0.1);
+  transition: all 0.3s ease;
+}
+
+.opinion-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.15);
+}
+
+.opinion-text {
+  font-family: "Poppins", sans-serif;
+  color: #3a2e2e;
+  font-size: 0.95rem;
+  margin-bottom: 0.8rem;
+}
+
+.autor-opinion {
+  font-family: "Playfair Display", serif;
+  color: #7a4a3b;
+  font-size: 1rem;
+  font-weight: 600;
+}
+
+/*  Responsivo */
+@media (max-width: 768px) {
+  .comunidad-section {
+    text-align: center;
+    padding: 2rem 1.2rem;
+  }
+
+  .titulo-aurora {
+    font-size: 1.8rem;
+  }
+
+  .opinion-card {
+    margin-bottom: 1rem;
+  }
+}

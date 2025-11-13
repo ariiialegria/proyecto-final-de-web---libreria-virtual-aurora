@@ -5,7 +5,7 @@
         <div class="mb-3">
             <label for="titulo">titulo</label>
             <!-- formcontrolname -> obtiene el valor individual de cada dato ingresado  -->
-            <input id="titulo" type="text"  class="form-control" formControlName="titulo">
+            <input id="titulo" type="text" class="form-control" formControlName="titulo">
         </div>
         <div class="mb-3">
             <label for="descripcion">descripcion</label>
@@ -18,4 +18,9 @@
         <!-- el boton se va a deshabilitar cuando el formulario "nuevoproducto" no sea valido ("!") ej: faltan rellenar campos -->
         <button type="submit" class="btn btn-primary w-100" [disabled]="!nuevoProducto.valid">agregar </button>
     </form>
-</div>
+
+    <ul class="list-group" *ngFor="let tarjeta of coleccionProductos"> 
+        <li class="list-group-item">{{tarjeta.titulo}} - {{tarjeta.precio}}</li>
+    </ul>
+
+</div> <!-- esto es un formulario para agregar productos -->

@@ -10,6 +10,8 @@ import { CommonModule } from '@angular/common'
 })
 export class Productos {
   public infoLibros: Product[];
+ /*  public infoNovedades: Product[]; */
+/*   public todosLosProductos: Product[]; */
 
   constructor() {
     this.infoLibros = [
@@ -132,7 +134,7 @@ export class Productos {
         autor: "Stephen King",
         precio: "$40.500",
         img: "https://acdn-us.mitiendanube.com/stores/004/088/117/products/688252-34a9e8d24f57d7600417277412707582-1024-1024.webp",
-        descripcion:"Carrie es la historia de una adolescente tímida y acosada llamada Carrie White, que vive con su madre, una fanática religiosa. Cuando sus compañeros de clase se burlan de ella de manera cruel, especialmente con una broma en el baile de graduación, Carrie desata su poder telequinético latente, causando una venganza terrorífica y destructiva en el pueblo. "
+        descripcion: "Carrie es la historia de una adolescente tímida y acosada llamada Carrie White, que vive con su madre, una fanática religiosa. Cuando sus compañeros de clase se burlan de ella de manera cruel, especialmente con una broma en el baile de graduación, Carrie desata su poder telequinético latente, causando una venganza terrorífica y destructiva en el pueblo. "
       },
       {
         id: "16",
@@ -142,14 +144,18 @@ export class Productos {
         img: "https://acdn-us.mitiendanube.com/stores/004/088/117/products/688285-7be609373602962e2217277414286174-1024-1024.webp",
         descripcion: "Acompaña a Percy a través de esta apasionante serie de aventuras sobre un mundo secreto, el mundo que los antiguos dioses griegos han recreado a nuestro alrededor en pleno siglo XXI. Este estuche contiene las novelas: El ladrón del rayo, El mar de los mounstruos, La maldición del titán,La batlla del laberinto, El último hereo del Olimpo, El cáliz de los dioses."
       },
+    ];
+   
 
+  /*   this.todosLosProductos=[ //combina los dos arreglos en un solo arreglo.
+      ...this.infoLibros, // Usá el operador spread (...) para desplegar el contenido de ambos arrays dentro de uno solo
+     ...this.infoNovedades
+    ]; */
 
-
-
-
-    ]
 
   }
+
+
   //variable para obtener los datos de un producto o una tarjeta selecionada
   //any--> NO va tener restriccion y admite cualquier tipo
   ProductosSeleccionado: any = null;
@@ -161,5 +167,10 @@ export class Productos {
    */
   verMas(producto: any) {
     this.ProductosSeleccionado = producto;
+  }
+
+  //mensaje de error para deshabilitar el botón comprar
+  mensajeError() {
+    alert("falla al redireccionar");
   }
 }

@@ -23,86 +23,245 @@
     text-shadow: 2px 2px 12px rgba(0, 0, 0, 0.6);
 }
 
-/* ✨ Sección general */
+/* 🌙 Sección general */
 .novedades-section {
-    background-color: #fffaf6;
-    border-radius: 20px;
-    padding: 3rem 2rem;
+  background-color: #fdf8f4;
+  padding: 3rem 2rem;
+  border-radius: 20px;
+  box-shadow: 0 4px 10px rgba(122, 74, 59, 0.08);
 }
 
-/* 🛍️ Título */
-.titulo-aurora {
-    font-family: "Playfair Display", serif;
-    color: #7a4a3b;
-    font-size: 2rem;
+.novedades-section h2 {
+  font-family: "Playfair Display", serif;
+  color: #7a4a3b;
+  text-align: center;
+  font-size: 2.2rem;
+  margin-bottom: 2rem;
 }
 
-/* 💫 Card */
+/* ✨ Carrusel */
+.carousel-inner {
+  display: flex;
+  align-items: stretch;
+}
+
+.carousel-item {
+  transition: transform 0.6s ease-in-out;
+}
+
+.carousel-control-prev-icon,
+.carousel-control-next-icon {
+  background-color: #b37b5d;
+  border-radius: 50%;
+  padding: 1rem;
+}
+
+.carousel-control-prev-icon:hover,
+.carousel-control-next-icon:hover {
+  background-color: #7a4a3b;
+}
+
+/* 📚 Cards - estilo igual a Productos */
 .card {
-    border: none;
-    background-color: #fdf8f4;
-    box-shadow: 0 5px 14px rgba(0, 0, 0, 0.1);
-    transition: all 0.3s ease;
-    border-radius: 10px;
+  border: none;
+  border-radius: 16px;
+  overflow: hidden;
+  background-color: #fff;
+  box-shadow: 0 4px 12px rgba(122, 74, 59, 0.15);
+  transition: all 0.3s ease;
+  height: auto;       /* ajustado para que la card no force altura */
+  max-width: 300px;   /* ancho máximo menor para que se vean más pequeñas */
+  margin: 0 auto;     /* centra la card en columnas estrechas */
 }
 
 .card:hover {
-    transform: translateY(-5px);
-    box-shadow: 0 10px 22px rgba(0, 0, 0, 0.15);
+  transform: translateY(-6px);
+  box-shadow: 0 8px 20px rgba(122, 74, 59, 0.2);
 }
 
+/* Imagen sin recorte (altura automática y ancho completo) */
 .card-img-top {
-    object-fit: contain;
-    height: 280px;
-    background-color: #fff;
-    border-radius: 10px 10px 0 0;
-    padding: 10px;
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+  background-color: #fdf8f4;
+  padding: 6px;       /* menos padding para reducir tamaño visual */
+  transition: all 0.3s ease;
 }
 
-/* 📝 Texto */
+.card:hover .card-img-top {
+  filter: brightness(95%);
+}
+
+/* Título y texto */
+.card-body {
+  text-align: center;
+  padding: 0.75rem;   /* padding reducido */
+}
+
 .card-title {
-    font-family: "Playfair Display", serif;
-    color: #7a4a3b;
-    text-align: center;
-    font-size: 1.1rem;
+  font-family: "Playfair Display", serif;
+  color: #7a4a3b;
+  font-size: 1.05rem; /* tamaño de fuente ligeramente menor */
+  margin-bottom: 0.25rem;
 }
 
 .card-text {
-    font-family: "Poppins", sans-serif;
-    color: #3a2e2e;
-    text-align: center;
+  font-family: "Poppins", sans-serif;
+  color: #3a2e2e;
+  font-size: 0.9rem;  /* tamaño de fuente menor */
+  margin-bottom: 0.25rem;
 }
 
 .precio {
-    color: #9c7b6a;
-    font-weight: 600;
-    margin-bottom: 0.5rem;
+  font-weight: bold;
+  color: #b37b5d;
 }
 
-/* 🌸 Botones */
-.btn-aurora {
-    background-color: #7a4a3b;
-    color: #fff;
-    border-radius: 25px;
-    padding: 6px 16px;
-    transition: all 0.3s ease;
-    font-size: 0.9rem;
+/* Botones */
+.btn-primary {
+  background-color: #7a4a3b;
+  border: none;
+  border-radius: 25px;
+  color: #fff;
+  font-size: 0.9rem;
+  padding: 8px 20px;
+  transition: all 0.3s ease;
+  margin-top: 0.5rem;
 }
 
-.btn-aurora:hover {
-    background-color: #b37b5d;
-    transform: scale(1.05);
+.btn-primary:hover {
+  background-color: #b37b5d;
+  transform: scale(1.05);
 }
 
-/* 🎠 Carrusel */
-.carousel-control-prev-icon,
-.carousel-control-next-icon {
-    filter: invert(70%) sepia(20%) saturate(200%) hue-rotate(320deg);
+a {
+  display: inline-block;
+  margin-left: 10px;
+  color: #7a4a3b;
+  text-decoration: none;
+  font-weight: 500;
 }
 
-/* Responsivo */
+a:hover {
+  text-decoration: underline;
+}
+
+/* 🪞 Modal */
+.modal-content {
+  background-color: #fffaf6;
+  border-radius: 15px;
+  border: none;
+  box-shadow: 0 8px 20px rgba(122, 74, 59, 0.15);
+}
+
+.modal-header {
+  background-color: #7a4a3b;
+  color: #fff;
+  border-top-left-radius: 15px;
+  border-top-right-radius: 15px;
+}
+
+.modal-body p {
+  color: #3a2e2e;
+  font-family: "Poppins", sans-serif;
+  line-height: 1.6;
+}
+
+/* 🌙 Sección de Promociones */
+.promos {
+  background-color: #fdf8f4; /* beige claro de fondo */
+  padding: 3rem 2rem;
+  border-radius: 20px;
+  box-shadow: 0 4px 12px rgba(122, 74, 59, 0.08);
+  text-align: center;
+}
+
+/* ✨ Título principal */
+.promos h2 {
+  font-family: "Playfair Display", serif;
+  color: #7a4a3b;
+  font-size: 2.2rem;
+  margin-bottom: 2.5rem;
+  position: relative;
+}
+
+.promos h2::after {
+  content: "";
+  display: block;
+  width: 60px;
+  height: 3px;
+  background-color: #b37b5d;
+  margin: 10px auto 0 auto;
+  border-radius: 5px;
+}
+
+/* 🖼️ Imágenes */
+.promos img {
+  border-radius: 15px;
+  transition: all 0.4s ease;
+  box-shadow: 0 4px 15px rgba(122, 74, 59, 0.15);
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+  background-color: #fffaf6;
+}
+
+.promos img:hover {
+  transform: scale(1.05);
+  box-shadow: 0 8px 20px rgba(122, 74, 59, 0.25);
+}
+
+/* 📝 Texto de las promos */
+.promos h5 {
+  font-family: "Poppins", sans-serif;
+  color: #3a2e2e;
+  font-size: 1.1rem;
+  margin-top: 1rem;
+  font-weight: 500;
+  background-color: #fffaf6;
+  display: inline-block;
+  padding: 0.5rem 1rem;
+  border-radius: 10px;
+  box-shadow: 0 2px 6px rgba(122, 74, 59, 0.1);
+}
+
+/* 📱 Responsivo */
 @media (max-width: 768px) {
-    .card-img-top {
-        height: 220px;
-    }
+  .promos {
+    padding: 2rem 1rem;
+  }
+
+  .promos h2 {
+    font-size: 1.8rem;
+  }
+
+  .promos h5 {
+    font-size: 1rem;
+  }
+
+  .promos img {
+    margin-bottom: 1rem;
+  }
 }
+
+
+/* 📱 Responsivo */
+@media (max-width: 768px) {
+  .card-img-top {
+    height: auto;
+  }
+  .card {
+    margin-bottom: 1rem;
+  }
+}
+
+/* Ajustes responsive: en móviles ocupan todo el ancho */
+@media (max-width: 576px) {
+  .card {
+    max-width: 100%;
+  }
+}
+
+
+

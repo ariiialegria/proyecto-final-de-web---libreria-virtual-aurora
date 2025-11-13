@@ -1,10 +1,11 @@
 export interface Tarjeta {
-    id: number;
+    id: number | string ; // | es o
     titulo: string;
     descripcion?:string;
     precio:number;
     img?:string;
     alt?:string;
+    
 }
 /* export interface Animal{
     raza: string

@@ -3,19 +3,15 @@
     <img src="../../../assets/pexels-technobulka-2908976.jpg" class="img-fluid w-100" alt="Banner de la librería">
     <div class="position-absolute top-50 start-50 translate-middle">
         <h1 class="fw-bold"><span class="textAurora">Novedades</span></h1>
-        <p class="fs-4">Nuevas cosas y ofertas para vos</p>
+        <p class="fs-4">Descubrí las últimas novedades del mundo literario y nuestras nuevas colecciones.</p>
     </div>
 </div>
 
 <!--  Sección de Novedades -->
-<section class="novedades-section container my-5">
-
-    <!--  Carrusel 1: Tote Bags -->
-    <h2 class="titulo-aurora text-center mb-4">Tote Bags</h2>
-    <div id="carouselTote" class="carousel slide" data-bs-ride="carousel">
+<section class="novedades-section my-5">
+    <h2 class="text-center mb-4"> Libros Más Vendidos</h2>
+    <div id="novedadesCarousel" class="carousel slide" data-bs-ride="carousel">
         <div class="carousel-inner">
-
-            <!-- Primera tanda -->
             <div class="carousel-item active">
                 <div class="row justify-content-center">
                     <div class="col-md-4" *ngFor="let i of infoNovedades.slice(0,3)">
@@ -23,17 +19,22 @@
                             <img [src]="i.img" class="card-img-top" alt="{{i.titulo}}">
                             <div class="card-body">
                                 <h5 class="card-title">{{ i.titulo }}</h5>
+                                <p class="card-text">{{ i.autor }}</p>
                                 <p class="card-text precio">{{ i.precio }}</p>
-                                <button type="button" class="btn btn-aurora" data-bs-toggle="modal"
-                                    data-bs-target="#verMas" (click)="verMas(i)">Ver Más</button>
-                                <a href="#" class="btn btn-aurora ms-2">Comprar</a>
+                                 <!-- enviamos por parametro del evento click a un elemento seleccionado de la coleccion -->
+                                <button type="button" class="btn btn-primary" data-bs-toggle="modal"
+                                    data-bs-target="#verMas" (click)="verMas(i)">
+                                    Ver Más
+                                </button>
+                                <!-- función para deshabilitar el botón compra -->
+                                <a (click)="mensajeError()">Comprar</a>
+                                <!--  <a href="#" class="btn btn-primary">Comprar</a> -->
                             </div>
                         </div>
                     </div>
                 </div>
             </div>
 
-            <!-- Segunda tanda -->
             <div class="carousel-item">
                 <div class="row justify-content-center">
                     <div class="col-md-4" *ngFor="let i of infoNovedades.slice(3,6)">
@@ -41,95 +42,71 @@
                             <img [src]="i.img" class="card-img-top" alt="{{i.titulo}}">
                             <div class="card-body">
                                 <h5 class="card-title">{{ i.titulo }}</h5>
+                                <p class="card-text">{{ i.autor }}</p>
                                 <p class="card-text precio">{{ i.precio }}</p>
-                                <button type="button" class="btn btn-aurora" data-bs-toggle="modal"
-                                    data-bs-target="#verMas" (click)="verMas(i)">Ver Más</button>
-                                <a href="#" class="btn btn-aurora ms-2">Comprar</a>
+                                <!-- enviamos por parametro del evento click a un elemento seleccionado de la coleccion -->
+                                <button type="button" class="btn btn-primary" data-bs-toggle="modal"
+                                    data-bs-target="#verMas" (click)="verMas(i)">
+                                    Ver Más
+                                </button>
+                                <!-- función para deshabilitar el botón compra -->
+                                <a (click)="mensajeError()">Comprar</a>
+                                <!--  <a href="#" class="btn btn-primary">Comprar</a> -->
                             </div>
                         </div>
                     </div>
                 </div>
             </div>
-
         </div>
 
-        <!-- Controles -->
-        <button class="carousel-control-prev" type="button" data-bs-target="#carouselTote" data-bs-slide="prev">
+        <!-- Controles carrusel -->
+        <button class="carousel-control-prev" type="button" data-bs-target="#novedadesCarousel" data-bs-slide="prev">
             <span class="carousel-control-prev-icon"></span>
         </button>
-        <button class="carousel-control-next" type="button" data-bs-target="#carouselTote" data-bs-slide="next">
-            <span class="carousel-control-next-icon"></span>
-        </button>
-    </div>
-
-    <!-- Carrusel 2: Marcapáginas y Remeras -->
-    <h2 class="titulo-aurora text-center mt-5 mb-4">Marcapáginas y Remeras</h2>
-    <div id="carouselOtros" class="carousel slide" data-bs-ride="carousel">
-        <div class="carousel-inner">
-
-            <!-- Primera tanda -->
-            <div class="carousel-item active">
-                <div class="row justify-content-center">
-                    <div class="col-md-4" *ngFor="let i of infoNovedades.slice(6,9)">
-                        <div class="card h-100">
-                            <img [src]="i.img" class="card-img-top" alt="{{i.titulo}}">
-                            <div class="card-body">
-                                <h5 class="card-title">{{ i.titulo }}</h5>
-                                <p class="card-text precio">{{ i.precio }}</p>
-                                <button type="button" class="btn btn-aurora" data-bs-toggle="modal"
-                                    data-bs-target="#verMas" (click)="verMas(i)">Ver Más</button>
-                                <a href="#" class="btn btn-aurora ms-2">Comprar</a>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-
-            <!-- Segunda tanda -->
-            <div class="carousel-item">
-                <div class="row justify-content-center">
-                    <div class="col-md-4" *ngFor="let i of infoNovedades.slice(9,12)">
-                        <div class="card h-100">
-                            <img [src]="i.img" class="card-img-top" alt="{{i.titulo}}">
-                            <div class="card-body">
-                                <h5 class="card-title">{{ i.titulo }}</h5>
-                                <p class="card-text precio">{{ i.precio }}</p>
-                                <button type="button" class="btn btn-aurora" data-bs-toggle="modal"
-                                    data-bs-target="#verMas" (click)="verMas(i)">Ver Más</button>
-                                <a href="#" class="btn btn-aurora ms-2">Comprar</a>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-
-        </div>
-
-        <!-- Controles -->
-        <button class="carousel-control-prev" type="button" data-bs-target="#carouselOtros" data-bs-slide="prev">
-            <span class="carousel-control-prev-icon"></span>
-        </button>
-        <button class="carousel-control-next" type="button" data-bs-target="#carouselOtros" data-bs-slide="next">
+        <button class="carousel-control-next" type="button" data-bs-target="#novedadesCarousel" data-bs-slide="next">
             <span class="carousel-control-next-icon"></span>
         </button>
     </div>
 </section>
 
-<!--  Modal -->
+<!-- Modal BIDIRECCIONAL -->
 <div class="modal fade" id="verMas" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
     <div class="modal-dialog">
         <div class="modal-content">
             <div class="modal-header">
+                <!-- admite propiedades de la variable -->
                 <h1 class="modal-title fs-5" id="exampleModalLabel">{{ProductosSeleccionado?.titulo}}</h1>
                 <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
             </div>
             <div class="modal-body">
-                <p>{{ProductosSeleccionado?.descripcion}}</p>
+                <!-- descripcion -->
+                <div class="modal-info">
+                    <p>{{ProductosSeleccionado?.descripcion}}</p>
+                </div>
             </div>
             <div class="modal-footer">
                 <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cerrar</button>
-                <button type="button" class="btn btn-primary">Comprar</button>
+               
             </div>
         </div>
     </div>
 </div>
+
+<!-- promociones -->
+ <section class="promos my-5">
+  <h2 class="text-center mb-4"> Promociones de la Semana </h2>
+  <div class="row justify-content-center">
+    <div class="col-md-3 text-center">
+      <img src="assets/promo romanticona.png" class="img-fluid rounded shadow">
+      <h5 class="mt-2">2x1 en novelas románticas</h5>
+    </div>
+    <div class="col-md-3 text-center">
+      <img src="assets/promo totes.png" class="img-fluid rounded shadow">
+      <h5 class="mt-2">20% off en tote bags</h5>
+    </div>
+    <div class="col-md-3 text-center">
+      <img src="assets/promo argentina.png" class="img-fluid rounded shadow">
+      <h5 class="mt-2">Descuentos en editoriales argentinas</h5>
+    </div>
+  </div>
+</section>

@@ -26,6 +26,7 @@
   font-family: "Playfair Display", serif;
   letter-spacing: 2px;
   text-shadow: 3px 3px 10px rgba(0, 0, 0, 0.6);
+  color: #f6d28b; /* Añadiendo el color dorado */
 }
 
 .banner p {
@@ -35,7 +36,7 @@
 
 /* Sección Nosotros */
 .nosotros-section {
-  background-color:  #f6d28b;;
+  background-color: #fdf8f4;;
   border-radius: 20px;
   padding: 3rem 2rem;
 }
@@ -79,6 +80,57 @@
 .img-aurora:hover {
   transform: scale(1.03);
 }
+/* Sección general */
+.nacimiento-section {
+  background-color: #fdf8f4;
+  border-radius: 20px;
+  padding: 3rem 2rem;
+}
+
+/*  Título */
+.titulo-aurora {
+  font-family: "Playfair Display", serif;
+  color: #7a4a3b;
+  font-size: 2rem;
+  margin-bottom: 1rem;
+}
+
+/* Texto */
+.texto-aurora {
+  font-family: "Poppins", sans-serif;
+  color: #3a2e2e;
+  line-height: 1.7;
+  margin-bottom: 1rem;
+}
+
+/*  Imagen */
+.img-nacimiento {
+  max-width: 85%;
+  border-radius: 10px;
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.1);
+  transition: transform 0.4s ease;
+}
+
+.img-nacimiento:hover {
+  transform: scale(1.03);
+}
+
+/*  Responsivo */
+@media (max-width: 768px) {
+  .nacimiento-section {
+    text-align: center;
+    padding: 2rem 1rem;
+  }
+
+  .img-nacimiento {
+    max-width: 100%;
+  }
+
+  .titulo-aurora {
+    font-size: 1.8rem;
+  }
+}
+
 
 /* Responsivo */
 @media (max-width: 768px) {
